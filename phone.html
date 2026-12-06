@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shear Clock · 手机量轴台 390px</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="mobile.css">
+</head>
+<body class="phone-body">
+<div class="phone-shell">
+<header class="phone-header"><div><h1>手机量轴</h1><p>全椭圆接台 · 独立 390px</p></div><a class="page-link light" href="index.html">回主台</a></header>
+<main class="phone-main">
+  <section class="phone-card">
+    <h2>开接台档（第一轴已在主台实读保存）</h2>
+    <label class="upload phone-upload">选择接台 JSON<input id="phone-open" type="file" accept=".json,application/json"></label>
+    <div class="controls phone-demo">
+      <button id="load-narrow" type="button">Narrow 首轴档</button>
+      <button id="load-wide" type="button">Wide 首轴档</button>
+      <button id="load-covered" type="button">Covered 首轴档</button>
+    </div>
+    <p id="phone-stage" class="status"></p>
+    <div id="phone-conflicts"></div>
+  </section>
+  <section class="phone-card">
+    <h2>当地第二独立半轴实量</h2>
+    <div id="phone-axis"></div>
+    <div class="controls phone-actions">
+      <button id="phone-measure" type="button" class="big-strike">实际量第二轴</button>
+      <button id="phone-export" type="button">导完成接台档</button>
+      <button id="phone-csv" type="button">接台钟读 CSV</button>
+    </div>
+    <div id="phone-view"></div>
+  </section>
+  <p class="phone-foot"><a class="page-link" href="shift.html">去 390px 班档续敲页 ↗</a></p>
+</main>
+</div>
+<script type="module" src="src/phone-page.mjs"></script>
+</body>
+</html>

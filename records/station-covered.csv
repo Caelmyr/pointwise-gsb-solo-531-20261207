@@ -1,0 +1,6 @@
+真钟,台号,台序列号,原封,首轴sx是否真读,次轴sy读数,钟型,增益,传播首基列x,传播首基列y,传播次基列x,传播次基列y,当地椭圆峰能,峰参数方向u,实际复算能,签收
+1,Covered,SC-OC3,OMNI-94CDFB67,1,遮挡,U,0,0.5,0,,,0.25,,,pending
+2,Covered,SC-OC3,OMNI-94CDFB67,1,遮挡,U,1,0.25,0,,,0.0625,,,pending
+3,Covered,SC-OC3,OMNI-94CDFB67,1,遮挡,L,2,0.125,0.5,,,0.265625,,,pending
+4,Covered,SC-OC3,OMNI-94CDFB67,1,遮挡,L,2,0.0625,0.5,,,0.25390625,,,pending
+5,Covered,SC-OC3,OMNI-94CDFB67,1,遮挡,U,1,0.53125,0.25,,,0.3447265625,,,pending

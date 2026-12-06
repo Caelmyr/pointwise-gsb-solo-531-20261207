@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shear Clock · 390px 班档续敲</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="mobile.css">
+</head>
+<body class="phone-body">
+<div class="phone-shell">
+<header class="phone-header"><div><h1>班档续敲</h1><p>全方向过冲 · 独立 390px 页</p></div><a class="page-link light" href="index.html">回主台</a></header>
+<main class="phone-main">
+  <section class="phone-card">
+    <h2>开交班档</h2>
+    <p class="muted">主台导出的「N of 5」班档在此打开；页面只恢复已真打钟片，领单不会替你敲钟。</p>
+    <label class="upload phone-upload">选择班档 JSON<input id="shift-open" type="file" accept=".json,application/json"></label>
+    <div class="controls phone-demo">
+      <button id="load-a" type="button">载入路 A · UULUU（主台已真打 2 钟）</button>
+      <button id="load-b" type="button">载入路 B · UULLU（同一真首钟 · 已真打 2 钟）</button>
+    </div>
+    <p id="shift-stage" class="status"></p>
+    <div id="shift-conflicts"></div>
+  </section>
+  <section class="phone-card" id="shift-desk-card">
+    <h2>续钟台</h2>
+    <div id="shift-slots"></div>
+    <div class="controls phone-actions">
+      <button id="shift-strike" type="button" class="big-strike">实际打下一钟</button>
+      <button id="shift-drop" type="button">撤回工单预选</button>
+    </div>
+    <div id="shift-adopted" class="status"></div>
+    <div id="shift-ledger"></div>
+  </section>
+  <section class="phone-card">
+    <h2>全方向取峰与复算</h2>
+    <div id="shift-risk"></div>
+    <div class="controls phone-actions">
+      <button id="shift-export" type="button">导完成班档</button>
+      <button id="shift-report" type="button">取峰复算 TXT</button>
+      <button id="shift-csv" type="button">两基列 CSV</button>
+      <button id="shift-clockcsv" type="button">真实钟读 CSV</button>
+    </div>
+  </section>
+  <p class="phone-foot"><a class="page-link" href="phone.html">去手机量轴页（Narrow / Wide / Covered） ↗</a></p>
+</main>
+</div>
+<script type="module" src="src/shift-page.mjs"></script>
+</body>
+</html>

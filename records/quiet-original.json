@@ -1,0 +1,176 @@
+{
+  "format": "shear-clock-v1",
+  "session": {
+    "mode": "quiet",
+    "lot": "SC-QUIET5",
+    "rows": [
+      {
+        "clock": 1,
+        "gain": 0,
+        "fee": 0,
+        "spent": 0,
+        "before": [
+          0,
+          1
+        ],
+        "after": [
+          0,
+          0.5
+        ],
+        "energy": 0.25
+      },
+      {
+        "clock": 2,
+        "gain": 0,
+        "fee": 0,
+        "spent": 0,
+        "before": [
+          0,
+          0.5
+        ],
+        "after": [
+          0,
+          0.25
+        ],
+        "energy": 0.0625
+      },
+      {
+        "clock": 3,
+        "gain": 0,
+        "fee": 0,
+        "spent": 0,
+        "before": [
+          0,
+          0.25
+        ],
+        "after": [
+          0,
+          0.125
+        ],
+        "energy": 0.015625
+      },
+      {
+        "clock": 4,
+        "gain": 0,
+        "fee": 0,
+        "spent": 0,
+        "before": [
+          0,
+          0.125
+        ],
+        "after": [
+          0,
+          0.0625
+        ],
+        "energy": 0.00390625
+      },
+      {
+        "clock": 5,
+        "gain": 0,
+        "fee": 0,
+        "spent": 0,
+        "before": [
+          0,
+          0.0625
+        ],
+        "after": [
+          0,
+          0.03125
+        ],
+        "energy": 0.0009765625
+      }
+    ],
+    "spent": 0
+  },
+  "limits": {
+    "cost": 9,
+    "peak": 1.125
+  },
+  "runs": [],
+  "selected": null,
+  "adopted": null,
+  "samples": [
+    {
+      "mode": "quiet",
+      "lot": "SC-QUIET5",
+      "rows": [
+        {
+          "clock": 1,
+          "gain": 0,
+          "fee": 0,
+          "spent": 0,
+          "before": [
+            0,
+            1
+          ],
+          "after": [
+            0,
+            0.5
+          ],
+          "energy": 0.25
+        },
+        {
+          "clock": 2,
+          "gain": 0,
+          "fee": 0,
+          "spent": 0,
+          "before": [
+            0,
+            0.5
+          ],
+          "after": [
+            0,
+            0.25
+          ],
+          "energy": 0.0625
+        },
+        {
+          "clock": 3,
+          "gain": 0,
+          "fee": 0,
+          "spent": 0,
+          "before": [
+            0,
+            0.25
+          ],
+          "after": [
+            0,
+            0.125
+          ],
+          "energy": 0.015625
+        },
+        {
+          "clock": 4,
+          "gain": 0,
+          "fee": 0,
+          "spent": 0,
+          "before": [
+            0,
+            0.125
+          ],
+          "after": [
+            0,
+            0.0625
+          ],
+          "energy": 0.00390625
+        },
+        {
+          "clock": 5,
+          "gain": 0,
+          "fee": 0,
+          "spent": 0,
+          "before": [
+            0,
+            0.0625
+          ],
+          "after": [
+            0,
+            0.03125
+          ],
+          "energy": 0.0009765625
+        }
+      ],
+      "spent": 0
+    }
+  ]
+}

@@ -27,8 +27,62 @@
   <div id="receipts" class="controls"></div><p id="judgment" class="status"></p>
   <div class="table-wrap"><table><thead><tr><th>真钟</th><th>场地输入</th><th>实旧 X / Y</th><th>实新 X / Y</th><th>平方能</th></tr></thead><tbody id="gate"></tbody></table></div>
 </section>
+<section class="wide omni-section" id="omni-shift" aria-labelledby="omni-title">
+  <h2 id="omni-title">新交班 · 全方向过冲 <span class="tag">U/L 实钟片 · 五钟</span> <a class="page-link" href="shift.html" target="_blank" rel="noopener">独立 390px 续敲页 ↗</a></h2>
+  <p class="omni-lead">五个具名实际钟片增益依次 <code>[0,1,2,2,1]</code>。先真打第 1 钟的 <b>U(0)</b>，另四钟才可实际装 <b>U(g)</b>（免费）或 <b>L(g)</b>（第 2–5 钟的 L 分别花 <b>2 / 1 / 3 / 1</b> 币；L 把上一钟 X 的 g 倍送到新 Y）。两类每级特征值都是两个 1/2，实际积按后来钟片左乘 <code>P_i=M_i…M_1</code>。交件硬条件：同一实测试种 <code>(0,1)</code> 的末 X 至少 1。领单只给工单，绝不替操作员敲钟。</p>
+  <div class="controls">
+    <button id="omni-new" type="button">新装交班</button>
+    <label class="upload">开交班档<input id="omni-open" type="file" accept=".json,application/json"></label>
+    <button id="omni-export" type="button">导班档 JSON</button>
+    <button id="omni-report" type="button">取峰复算 TXT</button>
+    <button id="omni-basis-csv" type="button">两基列/积 CSV</button>
+    <button id="omni-clock-csv" type="button">真实钟读 CSV</button>
+  </div>
+  <form class="controls omni-limits" id="omni-limits">
+    <label>默认总费上限<input id="omni-max-cost" type="number" min="0" max="16" step="1" value="5" required></label>
+    <label>全方向风险上限<input id="omni-max-risk" type="number" min="0" max="100" step="any" value="10" required></label>
+    <button type="submit">应用限 · 按真正当前钟重算</button>
+  </form>
+  <p id="omni-stage" class="status"></p>
+  <div id="omni-options" class="omni-options"></div>
+  <p id="omni-adopted" class="status"></p>
+  <div id="omni-slots" class="omni-slots"></div>
+  <div class="controls">
+    <button id="omni-strike" type="button">实际打下一钟</button>
+    <button id="omni-branch" type="button" title="以已真打的首钟 U(0) 为共同根，另开一路（只复制首钟实账）">从同一真首钟另开一路</button>
+    <button id="omni-drop" type="button">撤回采用</button>
+  </div>
+  <div id="omni-ledger"></div>
+  <div id="omni-risk"></div>
+  <div id="omni-conflicts"></div>
+</section>
+<section class="wide omni-section" id="omni-stations" aria-labelledby="omni-station-title">
+  <h2 id="omni-station-title">全椭圆新接台 · Narrow / Wide / Covered <a class="page-link" href="phone.html" target="_blank" rel="noopener">手机 390px 量轴页 ↗</a></h2>
+  <p class="omni-lead">把真正打成的 <b>UULLU</b> 作为固定原封送三个新接台。当地真实入射为 <code>diag(sx,sy)·u</code>（<code>‖u‖=1</code>）：Narrow 实半轴 <code>(1, 3/4)</code>，Wide <code>(1, 5/4)</code>，Covered 只证首轴 1、末轴遮挡。两当地基列按同一实封逐钟传播，以当地矩阵的整个椭圆最大平方能签收，门限 <b>2</b>。缺轴不得用封发前数据、别台半轴或名义值补答。</p>
+  <div class="controls">
+    <label>接台位<select id="omni-station-select">
+      <option value="Narrow">Narrow · SC-ON1（实轴 1, 3/4）</option>
+      <option value="Wide">Wide · SC-OW2（实轴 1, 5/4）</option>
+      <option value="Covered">Covered · SC-OC3（仅首轴 1）</option>
+    </select></label>
+    <button id="omni-fetch-seal" type="button">接取固定 UULLU 原封</button>
+    <button id="omni-axis1" type="button">三台流程：实读第一轴并落账</button>
+    <button id="omni-station-export" type="button">导当前接台档</button>
+    <button id="omni-station-csv" type="button">接台钟读 CSV</button>
+    <label class="upload">开接台档回查<input id="omni-station-open" type="file" accept=".json,application/json"></label>
+  </div>
+  <div class="controls conflict-drills">
+    <span class="drill-label">冲突演练（只读取证，不改原封）：</span>
+    <button id="omni-conflict-axis" type="button">打开被改一条半轴的档</button>
+    <button id="omni-conflict-swap" type="button">打开串入另一真台的档</button>
+  </div>
+  <p id="omni-station-stage" class="status"></p>
+  <div id="omni-station-conflicts"></div>
+  <div id="omni-station-view"></div>
+</section>
 <p id="message" class="wide" role="status"></p>
 </main>
 <script type="module" src="src/app.mjs"></script>
+<script type="module" src="src/omni-page.mjs"></script>
 </body>
 </html>

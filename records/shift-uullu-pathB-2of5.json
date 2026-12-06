@@ -1,0 +1,177 @@
+{
+  "format": "omni-shift-v1",
+  "kind": "shift-desk",
+  "lot": "OM-SOLO531",
+  "pathId": "B",
+  "parent": {
+    "branchedFrom": "A",
+    "sharedFirstClock": {
+      "clock": 1,
+      "gain": 0,
+      "type": "U",
+      "fee": 0,
+      "spent": 0,
+      "before": [
+        0,
+        1
+      ],
+      "after": [
+        0,
+        0.5
+      ],
+      "energy": 0.25
+    }
+  },
+  "gains": [
+    0,
+    1,
+    2,
+    2,
+    1
+  ],
+  "rows": [
+    {
+      "clock": 1,
+      "gain": 0,
+      "type": "U",
+      "fee": 0,
+      "spent": 0,
+      "before": [
+        0,
+        1
+      ],
+      "after": [
+        0,
+        0.5
+      ],
+      "energy": 0.25
+    },
+    {
+      "clock": 2,
+      "gain": 1,
+      "type": "U",
+      "fee": 0,
+      "spent": 0,
+      "before": [
+        0,
+        0.5
+      ],
+      "after": [
+        0.5,
+        0.25
+      ],
+      "energy": 0.3125
+    }
+  ],
+  "spent": 0,
+  "limits": {
+    "cost": 5,
+    "risk": 10
+  },
+  "adopted": [
+    "U",
+    "U",
+    "L",
+    "L",
+    "U"
+  ],
+  "note": "",
+  "report": {
+    "risk": 0.36427669529663687,
+    "peakClock": 2,
+    "peakDirection": [
+      0.3826834323650898,
+      0.9238795325112866
+    ],
+    "peakExactExpression": "(3/8 + √(1/8))/2",
+    "clocks": [
+      {
+        "clock": 1,
+        "type": "U",
+        "gain": 0,
+        "product": [
+          [
+            0.5,
+            0
+          ],
+          [
+            0,
+            0.5
+          ]
+        ],
+        "lambda": 0.25,
+        "peakDirection": [
+          1,
+          0
+        ],
+        "exactExpression": "(1/2 + √(0))/2",
+        "recomputed": [
+          0.5,
+          0
+        ],
+        "recomputedEnergy": 0.25,
+        "basisE1": [
+          0.5,
+          0
+        ],
+        "basisE2": [
+          0,
+          0.5
+        ]
+      },
+      {
+        "clock": 2,
+        "type": "U",
+        "gain": 1,
+        "product": [
+          [
+            0.25,
+            0.5
+          ],
+          [
+            0,
+            0.25
+          ]
+        ],
+        "lambda": 0.36427669529663687,
+        "peakDirection": [
+          0.3826834323650898,
+          0.9238795325112866
+        ],
+        "exactExpression": "(3/8 + √(1/8))/2",
+        "recomputed": [
+          0.5576106243469158,
+          0.23096988312782166
+        ],
+        "recomputedEnergy": 0.36427669529663687,
+        "basisE1": [
+          0.25,
+          0
+        ],
+        "basisE2": [
+          0.5,
+          0.25
+        ]
+      }
+    ],
+    "trail": [
+      {
+        "clock": 1,
+        "vector": [
+          0.1913417161825449,
+          0.4619397662556433
+        ],
+        "energy": 0.24999999999999994
+      },
+      {
+        "clock": 2,
+        "vector": [
+          0.5576106243469158,
+          0.23096988312782166
+        ],
+        "energy": 0.36427669529663687
+      }
+    ]
+  },
+  "seal": "OMNI-BB4AAB2A"
+}
