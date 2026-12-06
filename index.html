@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shear Clock · 双路台</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div><h1>Shear Clock</h1><p>双路瞬态试验台</p></div><div class="controls archive"><button id="save">下载钟档</button><label class="upload">打开钟档<input id="open" type="file" accept=".json,application/json"></label></div></header>
+<main>
+<section class="wide" aria-labelledby="source-title">
+  <h2 id="source-title">源台</h2>
+  <div class="controls"><label>钟片<select id="mode"><option value="quiet">Quiet · 零耦合</option><option value="carry">Carry · 跨路</option><option value="crew" selected>班用可调钟片</option></select></label><button id="new">新装钟片</button><label>下一钟增益<select id="gain"></select></label><button id="tick">实际打一钟</button></div>
+  <p id="stage" class="status"></p>
+  <div class="plates"><figure><figcaption>真实状态与平方能</figcaption><canvas id="actual" width="550" height="270" aria-label="真实的两路状态和平方能轨迹"></canvas><p class="key"><span>X · 黄</span><span>Y · 青</span><span>平方能 · 粉</span></p></figure><figure><figcaption>旧双根图 · 每根 1/2</figcaption><canvas id="old" width="300" height="170" aria-label="仅绘每钟两个半值的旧图"></canvas></figure></div>
+  <div class="controls"><button id="oldpng">旧根图 PNG</button><button id="truepng">真状态 PNG</button><button id="statecsv">真实钟读 CSV</button><button id="keep">留原件</button></div>
+  <div class="table-wrap"><table><thead><tr><th>真钟</th><th>增益</th><th>钟前 X / Y</th><th>钟后 X / Y</th><th>平方能</th><th>累计实费</th></tr></thead><tbody id="state"></tbody></table></div>
+  <div id="samples"></div>
+</section>
+<section aria-labelledby="work-title">
+  <h2 id="work-title">班用续钟</h2><p>末钟 X 必须恰为 1/4。</p>
+  <form class="controls" id="limits"><label>总钟费上限<input id="max-cost" type="number" min="0" max="16" required></label><label>全程峰能上限<input id="max-peak" type="number" min="0" max="8" step="any" required></label><button>应用硬限</button></form>
+  <p id="plan-state" class="status"></p><div id="options"></div><p id="adopted"></p><div class="controls"><button id="next">实际打工单下一钟</button><button id="drop">撤回采用</button></div>
+</section>
+<section aria-labelledby="receiver-title">
+  <h2 id="receiver-title">独立接台</h2><p>五钟均有真读且最大平方能不超过 1/2 才签收。</p>
+  <div class="controls"><label>当地注入台<select id="station"><option value="Calm">Calm · 零输入</option><option value="Bias">Bias · 第四钟偏入</option><option value="Covered">Covered · 第四钟遮读</option></select></label><button id="begin">接取原封</button><button id="read">当地实打一钟</button><button id="gatecsv">当地钟读 CSV</button></div>
+  <div id="receipts" class="controls"></div><p id="judgment" class="status"></p>
+  <div class="table-wrap"><table><thead><tr><th>真钟</th><th>场地输入</th><th>实旧 X / Y</th><th>实新 X / Y</th><th>平方能</th></tr></thead><tbody id="gate"></tbody></table></div>
+</section>
+<p id="message" class="wide" role="status"></p>
+</main>
+<script type="module" src="src/app.mjs"></script>
+</body>
+</html>
